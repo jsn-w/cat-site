@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+
+* {
+    font-family: 'Delius', cursive;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    scroll-behavior: smooth;
+    --navbar: #b9ab96;
+    --gallery: #c5b9a7;
+    --memes: #cfc4b4;
+    --soundboard: #dbcfc5;
+    --text-main: #3e372e;
+    --meme-text: #504d47;
+    --joke-bg: #e4ded5;
+    --footer: #dddad6;
+    color: #2f2b26;
+}
+
+body.dark {
+    --navbar: #2f2b26;
+    --gallery: #3a352f;
+    --memes: #443e37;
+    --soundboard: #4e463d;
+    --text-main: #e7e2da;
+    --meme-text: #6b655e;
+    --joke-bg: #d4c4ac;
+    --footer: #69635c;
+    color: #e8e2d8;
+}
+
+
+.navbar {
+    position: sticky;
+    background-color: var(--navbar);
+    text-align: center;
+    padding: 20px;
+    top: 0;
+    margin: 0;
+    z-index: 1000;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#modeToggle {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.gallery {
+    background: var(--gallery);
+    text-align: center;
+
+}
+.memes {
+    background: var(--memes);
+}
+.soundboard {
+    background: var(--soundboard);
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+p {
+    font-size: 24px;
+    text-align: center;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+}
+
+
+.cat-card {
+    position: relative;
+    display: inline-block;
+    margin: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    transition: background 1s;
+    overflow: hidden;
+}
+
+
+.cat-card img {
+    height: 320px;
+    border-radius: 25px;
+    transition: transform 2s;
+    display: block;
+}
+img:hover {
+    transform: scale(1.04);
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    color: #e7e2da;
+    padding: 20px;
+    background-color: #887e6f;
+    font-size: 18px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 1s;
+    z-index: 10;
+    border-radius: 0 0 25px 25px;
+}
+.cat-card:hover .caption {
+    opacity: 1;
+}
+
+.joke {
+    background: var(--joke-bg);
+    margin: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 24px;
+    transition: background 1s ease, transform 1s ease;
+}
+.joke:hover{
+    transform: scale(1.01);
+    background-color: #f1efeb;
+}
+
+.question {
+    text-align: left;
+    color: var(--meme-text);
+}
+
+.answer {
+    text-align: right;
+    opacity: 0;
+    color: var(--meme-text);
+    transition: opacity 1s ease;
+}
+.joke:hover .answer {
+    opacity: 1;
+}
+
+.soundboard {
+    text-align: center;
+}
+.soundboard button {
+    background-color: #c7baa8;
+    color: #f1ede6;
+    border: none;
+    padding: 10px 20px;
+    margin: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 1s ease;
+}
+.soundboard button:hover {
+    background-color: #f1ede6;
+    color: #c7baa8;
+}
+
+footer {
+    background: var(--footer);
+    padding: 30px 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+footer p {
+    color: var(--text-main);
+}

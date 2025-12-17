@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>cat</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <div class="navbar">
+            cat zone
+            <button id="modeToggle">🌙</button>
+        </div>
+
+        <section class="gallery">
+            <div class="container">
+                <h1>cat-llery!</h1>
+                <p>if you don't like cats, please exit this page ):</p>
+
+                <div class="cat-card">
+                    <img src="cat1.jpg" alt="1">
+                    <div class="caption">hello!! i meant meeooooww</div>
+                </div>
+
+                <div class="cat-card">
+                    <img src="cat2.jpg" alt="1">
+                    <div class="caption">stop staring at me</div>
+                </div>
+
+                <div class="cat-card">
+                    <img src="cat3.jpg" alt="1">
+                    <div class="caption">. . .</div>
+                </div>
+
+                <div class="cat-card">
+                    <img src="cat4.jpg" alt="1">
+                    <div class="caption">can you play with me?</div>
+                </div>
+
+                <div class="cat-card">
+                    <img src="cat5.jpg" alt="1">
+                    <div class="caption">ha!</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="memes">
+            <div class="container">
+                <h1>memes</h1>
+                <div class="joke">
+                    <div class="question">Why are cats good at video games?</div>
+                    <div class="answer">Because they have nine lives!</div>
+                </div>
+                <div class="joke">
+                    <div class="question">Where does a cat go when it loses its tail?</div>
+                    <div class="answer">To the retail store!</div>
+                </div>
+                <div class="joke">
+                    <div class="question">What did the cat say after hearing a funny joke?</div>
+                    <div class="answer">LMAAAOOOOOOO</div>
+                </div>
+                <div class="joke">
+                    <div class="question">What do you call a fluffy male cat asleep on a bed?</div>
+                    <div class="answer">A Himalayan!</div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="soundboard">
+            <div class="container">
+                <h1>cat soundboard</h1>
+                <button onclick="new Audio('meow.mp3').play()">Meow</button>
+                <button onclick="new Audio('angry.mp3').play()">Angry</button>
+                <button onclick="new Audio('purr.mp3').play()">Purr</button>
+                <button onclick="new Audio('hiss.mp3').play()">Hiss</button>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <p>created by jsn-w</p>
+            </div>
+        </footer>    
+        
+        <script>
+            const toggle = document.getElementById("modeToggle");
+            toggle.addEventListener("click", () => {
+                document.body.classList.toggle("dark");
+                toggle.textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+            });
+        </script>
+
+    </body>
+
+</html>
